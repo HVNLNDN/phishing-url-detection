@@ -66,6 +66,7 @@ pip install -r requirements.txt
 Dependencies: `pandas`, `numpy`, `scikit-learn`.
 
 ## Dataset
+<<<<<<< HEAD
 
 This project uses the **PhiUSIIL Phishing URL Dataset** from the UCI
 Machine Learning Repository (not included in this repo due to size —
@@ -90,6 +91,12 @@ features rather than leakage.
 
 ## Usage
 
+=======
+Downloaded the PhiUSIIL Phishing URL Dataset from the UCI ML Repository:
+https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset
+
+## Ran
+>>>>>>> e6a1207d9c3e7e86eadb0f98a016bd77f99157df
 ```
 python train.py --data PhiUSIIL_Phishing_URL_Dataset.csv --label-col label
 ```
@@ -122,6 +129,7 @@ Naive Bayes underperforms the other two, most likely because its
 conditional-independence assumption doesn't hold well across these
 correlated URL features; it still beats the baseline by a wide margin.
 
+<<<<<<< HEAD
 **Limitations:**
 - The dataset's URLs and features reflect a snapshot in time;
   phishing techniques evolve, so a model trained here may not
@@ -146,3 +154,6 @@ https://youtu.be/G2oEyjSs0Tg
   BSD-licensed)
 - All code in this repository (`train.py`) was written for this
   project.
+=======
+Video URL:
+>>>>>>> e6a1207d9c3e7e86eadb0f98a016bd77f99157df
