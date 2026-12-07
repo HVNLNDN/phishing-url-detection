@@ -12,25 +12,7 @@ pip install -r requirements.txt
 Downloaded the PhiUSIIL Phishing URL Dataset from the UCI ML Repository:
 https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset
 
-Either download the CSV directly, or install the `ucimlrepo` package and
-call `fetch_ucirepo(id=967)`.
-
-**Label encoding:** the label column is named `label`, where **1 =
-legitimate** and **0 = phishing**. If you want "1" to mean phishing in
-your own analysis/write-up, flip it after loading:
-```python
-df["label"] = 1 - df["label"]
-```
-
-**Data leakage note:** this dataset includes a few features
-(`URLSimilarityIndex`, `CharContinuationRate`, `URLCharProb`,
-`TLDLegitimateProb`, `DomainTitleMatchScore`, `URLTitleMatchScore`) that
-are engineered by comparing a URL against known legitimate sites — they
-effectively encode the label itself. `train.py` drops these
-automatically so the reported accuracy reflects genuine predictive
-features rather than leakage.
-
-## Run
+## Ran
 ```
 python train.py --data PhiUSIIL_Phishing_URL_Dataset.csv --label-col label
 ```
