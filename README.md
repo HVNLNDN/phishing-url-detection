@@ -9,7 +9,7 @@ pip install -r requirements.txt
 ```
 
 ## Dataset
-Download the PhiUSIIL Phishing URL Dataset from the UCI ML Repository:
+Downloaded the PhiUSIIL Phishing URL Dataset from the UCI ML Repository:
 https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset
 
 Either download the CSV directly, or install the `ucimlrepo` package and
@@ -55,10 +55,4 @@ Bayes underperforms the other two — likely because its conditional
 independence assumption doesn't hold well across these correlated URL
 features — but still beats the baseline by a wide margin.
 
-## Next steps
-- [x] Download dataset, confirm label column name/encoding
-- [x] Run `train.py` on the full dataset
-- [x] Remove leakage-prone features for realistic results
-- [ ] Tune Random Forest (try `n_estimators`, `max_depth`) if time allows
-- [ ] Pick 3-5 real-world URLs to test the trained model on by hand
-- [ ] Record video demo (due Sun Dec 13)
+Video URL:
